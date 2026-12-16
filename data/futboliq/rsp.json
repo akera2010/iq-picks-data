@@ -1,37 +1,48 @@
 {
-  "generado": "2026-12-16T05:13:45.666Z",
+  "generado": "2026-12-16T05:15:35.315Z",
   "app": "futboliq",
   "desde": "2026-12-13",
   "hoy": "2026-12-16",
-  "dias": 3,
+  "dias": 4,
   "estadoHoy": {
     "hoy": "2026-12-16",
     "semana": "2026-12-14",
     "paso": 3,
-    "stake": 0,
-    "estado": "esperando el resultado anterior",
-    "fila": null,
-    "produjo": 1.5,
-    "aciertosSemana": 1,
+    "stake": 1.98,
+    "estado": "en juego",
+    "fila": {
+      "week": "2026-12-14",
+      "day": "2026-12-16",
+      "match": "Atromitos vs AEK Athens",
+      "pick": "KT_O35",
+      "odds": 1.31,
+      "paso": 3,
+      "stake": 1.98,
+      "cobro": 0,
+      "neto": 0,
+      "res": null
+    },
+    "produjo": 1.98,
+    "aciertosSemana": 2,
     "semanaAnterior": null,
     "mostrarResumenAnterior": false
   },
   "semanas": [
     {
       "week": "2026-12-14",
-      "apuestas": 2,
-      "aciertos": 1,
+      "apuestas": 3,
+      "aciertos": 2,
       "fallos": 0,
-      "neto": 1.5,
-      "capital": 11.5,
+      "neto": 1.98,
+      "capital": 6.98,
       "estado": "en curso"
     }
   ],
   "totales": {
-    "apuestas": 2,
-    "aciertos": 1,
+    "apuestas": 3,
+    "aciertos": 2,
     "fallos": 0,
-    "neto": 1.5,
+    "neto": 1.98,
     "acierto": 1
   },
   "filas": [
@@ -55,6 +66,18 @@
       "odds": 1.32,
       "paso": 2,
       "stake": 1.5,
+      "cobro": 1.98,
+      "neto": 0.48,
+      "res": "W"
+    },
+    {
+      "week": "2026-12-14",
+      "day": "2026-12-16",
+      "match": "Atromitos vs AEK Athens",
+      "pick": "KT_O35",
+      "odds": 1.31,
+      "paso": 3,
+      "stake": 1.98,
       "cobro": 0,
       "neto": 0,
       "res": null
