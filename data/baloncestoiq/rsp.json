@@ -1,0 +1,63 @@
+{
+  "generado": "2026-12-16T03:45:59.767Z",
+  "app": "baloncestoiq",
+  "desde": "2026-12-13",
+  "hoy": "2026-12-16",
+  "dias": 3,
+  "estadoHoy": {
+    "hoy": "2026-12-16",
+    "semana": "2026-12-14",
+    "paso": 1,
+    "stake": 0,
+    "estado": "cerrada hasta el lunes",
+    "fila": null,
+    "produjo": 0,
+    "aciertosSemana": 1,
+    "semanaAnterior": null,
+    "mostrarResumenAnterior": false
+  },
+  "semanas": [
+    {
+      "week": "2026-12-14",
+      "apuestas": 2,
+      "aciertos": 1,
+      "fallos": 1,
+      "neto": 0,
+      "capital": 5,
+      "estado": "cerrada"
+    }
+  ],
+  "totales": {
+    "apuestas": 2,
+    "aciertos": 1,
+    "fallos": 1,
+    "neto": 0,
+    "acierto": 0.5
+  },
+  "filas": [
+    {
+      "week": "2026-12-14",
+      "day": "2026-12-14",
+      "match": "UT Martin Skyhawks – Northwestern State Demons",
+      "pick": "TOT_O:129.5",
+      "odds": 1.88,
+      "paso": 1,
+      "stake": 5,
+      "cobro": 9.4,
+      "neto": 4.4,
+      "res": "W"
+    },
+    {
+      "week": "2026-12-14",
+      "day": "2026-12-15",
+      "match": "Ole Miss Rebels – Youngstown State Penguins",
+      "pick": "HC_V:+27.5",
+      "odds": 1.88,
+      "paso": 2,
+      "stake": 4.4,
+      "cobro": 0,
+      "neto": -4.4,
+      "res": "L"
+    }
+  ]
+}
