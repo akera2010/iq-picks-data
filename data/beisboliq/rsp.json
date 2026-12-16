@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-16T05:58:54.978Z",
+  "generado": "2026-12-16T06:30:19.650Z",
   "app": "beisboliq",
   "desde": "2026-12-13",
   "hoy": "2026-12-16",
@@ -8,30 +8,41 @@
     "hoy": "2026-12-16",
     "semana": "2026-12-14",
     "paso": 3,
-    "stake": 0,
-    "estado": "esperando el resultado anterior",
-    "fila": null,
-    "produjo": 2.15,
-    "aciertosSemana": 1,
+    "stake": 2.82,
+    "estado": "en juego",
+    "fila": {
+      "week": "2026-12-14",
+      "day": "2026-12-16",
+      "match": "Caneros de los Mochis vs Venados de Mazatlan",
+      "pick": "RL|H|1.5",
+      "odds": 1.3,
+      "paso": 3,
+      "stake": 2.82,
+      "cobro": 0,
+      "neto": 0,
+      "res": null
+    },
+    "produjo": 2.82,
+    "aciertosSemana": 2,
     "semanaAnterior": null,
     "mostrarResumenAnterior": false
   },
   "semanas": [
     {
       "week": "2026-12-14",
-      "apuestas": 2,
-      "aciertos": 1,
+      "apuestas": 3,
+      "aciertos": 2,
       "fallos": 0,
-      "neto": 2.15,
-      "capital": 12.15,
+      "neto": 2.82,
+      "capital": 7.82,
       "estado": "en curso"
     }
   ],
   "totales": {
-    "apuestas": 2,
-    "aciertos": 1,
+    "apuestas": 3,
+    "aciertos": 2,
     "fallos": 0,
-    "neto": 2.15,
+    "neto": 2.82,
     "acierto": 1
   },
   "filas": [
@@ -55,6 +66,18 @@
       "odds": 1.31,
       "paso": 2,
       "stake": 2.15,
+      "cobro": 2.82,
+      "neto": 0.67,
+      "res": "W"
+    },
+    {
+      "week": "2026-12-14",
+      "day": "2026-12-16",
+      "match": "Caneros de los Mochis vs Venados de Mazatlan",
+      "pick": "RL|H|1.5",
+      "odds": 1.3,
+      "paso": 3,
+      "stake": 2.82,
       "cobro": 0,
       "neto": 0,
       "res": null
