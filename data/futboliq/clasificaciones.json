@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-16T04:21:04+01:00",
+  "generatedAt": "2026-12-17T07:30:28+01:00",
   "temporada": "2026/27",
   "fuente": "football-data.co.uk mmz4281/2627 (resultados descargados)",
-  "ultimoResultado": "2026-12-14",
+  "ultimoResultado": "2026-12-16",
   "ligas": {
     "B1": {
       "nombre": "Jupiler Pro League",
@@ -1212,7 +1212,7 @@
     },
     "E2": {
       "nombre": "League One",
-      "partidos_jugados": 216,
+      "partidos_jugados": 219,
       "tabla": [
         {
           "pos": 1,
@@ -1229,13 +1229,13 @@
         {
           "pos": 2,
           "team": "Oxford",
-          "PJ": 18,
+          "PJ": 19,
           "G": 10,
           "E": 7,
-          "P": 1,
+          "P": 2,
           "GF": 34,
-          "GC": 19,
-          "DG": 15,
+          "GC": 20,
+          "DG": 14,
           "Pts": 37
         },
         {
@@ -1301,14 +1301,14 @@
         {
           "pos": 8,
           "team": "Milton Keynes Dons",
-          "PJ": 18,
+          "PJ": 19,
           "G": 6,
-          "E": 9,
+          "E": 10,
           "P": 3,
-          "GF": 34,
-          "GC": 25,
+          "GF": 35,
+          "GC": 26,
           "DG": 9,
-          "Pts": 27
+          "Pts": 28
         },
         {
           "pos": 9,
@@ -1384,6 +1384,18 @@
         },
         {
           "pos": 15,
+          "team": "Notts County",
+          "PJ": 17,
+          "G": 5,
+          "E": 7,
+          "P": 5,
+          "GF": 19,
+          "GC": 17,
+          "DG": 2,
+          "Pts": 22
+        },
+        {
+          "pos": 16,
           "team": "Wigan",
           "PJ": 19,
           "G": 6,
@@ -1395,7 +1407,7 @@
           "Pts": 22
         },
         {
-          "pos": 16,
+          "pos": 17,
           "team": "Burton",
           "PJ": 19,
           "G": 5,
@@ -1407,7 +1419,7 @@
           "Pts": 21
         },
         {
-          "pos": 17,
+          "pos": 18,
           "team": "Mansfield",
           "PJ": 17,
           "G": 5,
@@ -1419,7 +1431,19 @@
           "Pts": 20
         },
         {
-          "pos": 18,
+          "pos": 19,
+          "team": "Doncaster",
+          "PJ": 18,
+          "G": 5,
+          "E": 5,
+          "P": 8,
+          "GF": 22,
+          "GC": 29,
+          "DG": -7,
+          "Pts": 20
+        },
+        {
+          "pos": 20,
           "team": "AFC Wimbledon",
           "PJ": 18,
           "G": 5,
@@ -1431,39 +1455,15 @@
           "Pts": 20
         },
         {
-          "pos": 19,
-          "team": "Notts County",
-          "PJ": 16,
-          "G": 4,
-          "E": 7,
-          "P": 5,
-          "GF": 15,
-          "GC": 16,
-          "DG": -1,
-          "Pts": 19
-        },
-        {
-          "pos": 20,
-          "team": "Doncaster",
-          "PJ": 17,
-          "G": 4,
-          "E": 5,
-          "P": 8,
-          "GF": 21,
-          "GC": 29,
-          "DG": -8,
-          "Pts": 17
-        },
-        {
           "pos": 21,
           "team": "Peterboro",
-          "PJ": 18,
+          "PJ": 19,
           "G": 3,
           "E": 6,
-          "P": 9,
-          "GF": 16,
-          "GC": 28,
-          "DG": -12,
+          "P": 10,
+          "GF": 17,
+          "GC": 32,
+          "DG": -15,
           "Pts": 15
         },
         {
@@ -1493,20 +1493,20 @@
         {
           "pos": 24,
           "team": "Barnsley",
-          "PJ": 18,
+          "PJ": 19,
           "G": 2,
-          "E": 5,
+          "E": 6,
           "P": 11,
-          "GF": 16,
-          "GC": 33,
+          "GF": 17,
+          "GC": 34,
           "DG": -17,
-          "Pts": 11
+          "Pts": 12
         }
       ]
     },
     "E3": {
       "nombre": "League Two",
-      "partidos_jugados": 225,
+      "partidos_jugados": 226,
       "tabla": [
         {
           "pos": 1,
@@ -1583,13 +1583,13 @@
         {
           "pos": 7,
           "team": "Port Vale",
-          "PJ": 18,
+          "PJ": 19,
           "G": 8,
           "E": 4,
-          "P": 6,
-          "GF": 25,
-          "GC": 23,
-          "DG": 2,
+          "P": 7,
+          "GF": 26,
+          "GC": 25,
+          "DG": 1,
           "Pts": 28
         },
         {
@@ -1690,6 +1690,18 @@
         },
         {
           "pos": 16,
+          "team": "Colchester",
+          "PJ": 19,
+          "G": 5,
+          "E": 6,
+          "P": 8,
+          "GF": 20,
+          "GC": 26,
+          "DG": -6,
+          "Pts": 21
+        },
+        {
+          "pos": 17,
           "team": "Rochdale",
           "PJ": 19,
           "G": 6,
@@ -1701,7 +1713,7 @@
           "Pts": 21
         },
         {
-          "pos": 17,
+          "pos": 18,
           "team": "Shrewsbury",
           "PJ": 19,
           "G": 6,
@@ -1713,7 +1725,7 @@
           "Pts": 21
         },
         {
-          "pos": 18,
+          "pos": 19,
           "team": "Oldham",
           "PJ": 19,
           "G": 5,
@@ -1725,7 +1737,7 @@
           "Pts": 20
         },
         {
-          "pos": 19,
+          "pos": 20,
           "team": "Bristol Rvs",
           "PJ": 19,
           "G": 6,
@@ -1737,7 +1749,7 @@
           "Pts": 20
         },
         {
-          "pos": 20,
+          "pos": 21,
           "team": "Northampton",
           "PJ": 19,
           "G": 4,
@@ -1749,7 +1761,7 @@
           "Pts": 19
         },
         {
-          "pos": 21,
+          "pos": 22,
           "team": "Swindon",
           "PJ": 19,
           "G": 5,
@@ -1759,18 +1771,6 @@
           "GC": 28,
           "DG": -12,
           "Pts": 19
-        },
-        {
-          "pos": 22,
-          "team": "Colchester",
-          "PJ": 18,
-          "G": 4,
-          "E": 6,
-          "P": 8,
-          "GF": 18,
-          "GC": 25,
-          "DG": -7,
-          "Pts": 18
         },
         {
           "pos": 23,
@@ -2538,7 +2538,7 @@
     },
     "G1": {
       "nombre": "Super League Greece",
-      "partidos_jugados": 96,
+      "partidos_jugados": 97,
       "tabla": [
         {
           "pos": 1,
@@ -2554,6 +2554,18 @@
         },
         {
           "pos": 2,
+          "team": "AEK",
+          "PJ": 13,
+          "G": 10,
+          "E": 2,
+          "P": 1,
+          "GF": 34,
+          "GC": 8,
+          "DG": 26,
+          "Pts": 32
+        },
+        {
+          "pos": 3,
           "team": "Olympiakos",
           "PJ": 13,
           "G": 10,
@@ -2563,18 +2575,6 @@
           "GC": 8,
           "DG": 18,
           "Pts": 32
-        },
-        {
-          "pos": 3,
-          "team": "AEK",
-          "PJ": 12,
-          "G": 9,
-          "E": 2,
-          "P": 1,
-          "GF": 31,
-          "GC": 8,
-          "DG": 23,
-          "Pts": 29
         },
         {
           "pos": 4,
@@ -2687,13 +2687,13 @@
         {
           "pos": 13,
           "team": "Atromitos",
-          "PJ": 13,
+          "PJ": 14,
           "G": 1,
           "E": 4,
-          "P": 8,
+          "P": 9,
           "GF": 12,
-          "GC": 21,
-          "DG": -9,
+          "GC": 24,
+          "DG": -12,
           "Pts": 7
         },
         {
@@ -3798,7 +3798,7 @@
     },
     "SC1": {
       "nombre": "Scottish Championship",
-      "partidos_jugados": 88,
+      "partidos_jugados": 89,
       "tabla": [
         {
           "pos": 1,
@@ -3815,14 +3815,14 @@
         {
           "pos": 2,
           "team": "Dunfermline",
-          "PJ": 17,
-          "G": 8,
+          "PJ": 18,
+          "G": 9,
           "E": 8,
           "P": 1,
-          "GF": 23,
+          "GF": 24,
           "GC": 8,
-          "DG": 15,
-          "Pts": 32
+          "DG": 16,
+          "Pts": 35
         },
         {
           "pos": 3,
@@ -3899,13 +3899,13 @@
         {
           "pos": 9,
           "team": "Morton",
-          "PJ": 16,
+          "PJ": 17,
           "G": 5,
           "E": 1,
-          "P": 10,
+          "P": 11,
           "GF": 20,
-          "GC": 29,
-          "DG": -9,
+          "GC": 30,
+          "DG": -10,
           "Pts": 16
         },
         {
