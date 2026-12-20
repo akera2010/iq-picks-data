@@ -1,28 +1,17 @@
 {
-  "generado": "2026-12-19T09:32:54.105Z",
+  "generado": "2026-12-20T09:41:39.057Z",
   "app": "beisboliq",
   "desde": "2026-12-13",
-  "hoy": "2026-12-19",
+  "hoy": "2026-12-20",
   "dias": 8,
   "estadoHoy": {
-    "hoy": "2026-12-19",
+    "hoy": "2026-12-20",
     "semana": "2026-12-14",
-    "paso": 6,
-    "stake": 6.25,
-    "estado": "en juego",
-    "fila": {
-      "week": "2026-12-14",
-      "day": "2026-12-19",
-      "match": "Estrellas Orientales vs Toros del Este",
-      "pick": "RL|H|1.5",
-      "odds": 1.31,
-      "paso": 6,
-      "stake": 6.25,
-      "cobro": 0,
-      "neto": 0,
-      "res": null
-    },
-    "produjo": 6.25,
+    "paso": 1,
+    "stake": 0,
+    "estado": "cerrada hasta el lunes",
+    "fila": null,
+    "produjo": 0,
     "aciertosSemana": 5,
     "semanaAnterior": null,
     "mostrarResumenAnterior": false
@@ -32,18 +21,18 @@
       "week": "2026-12-14",
       "apuestas": 6,
       "aciertos": 5,
-      "fallos": 0,
-      "neto": 6.25,
-      "capital": 11.25,
-      "estado": "en curso"
+      "fallos": 1,
+      "neto": 0,
+      "capital": 5,
+      "estado": "cerrada"
     }
   ],
   "totales": {
     "apuestas": 6,
     "aciertos": 5,
-    "fallos": 0,
-    "neto": 6.25,
-    "acierto": 1
+    "fallos": 1,
+    "neto": 0,
+    "acierto": 0.8333333333333334
   },
   "filas": [
     {
@@ -115,8 +104,8 @@
       "paso": 6,
       "stake": 6.25,
       "cobro": 0,
-      "neto": 0,
-      "res": null
+      "neto": -6.25,
+      "res": "L"
     }
   ]
 }
