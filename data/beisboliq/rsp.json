@@ -1,20 +1,37 @@
 {
-  "generado": "2026-12-20T09:41:39.057Z",
+  "generado": "2026-12-21T08:32:28.455Z",
   "app": "beisboliq",
   "desde": "2026-12-13",
-  "hoy": "2026-12-20",
-  "dias": 8,
+  "hoy": "2026-12-21",
+  "dias": 9,
   "estadoHoy": {
-    "hoy": "2026-12-20",
-    "semana": "2026-12-14",
+    "hoy": "2026-12-21",
+    "semana": "2026-12-21",
     "paso": 1,
-    "stake": 0,
-    "estado": "cerrada hasta el lunes",
-    "fila": null,
+    "stake": 5,
+    "estado": "en juego",
+    "fila": {
+      "week": "2026-12-21",
+      "day": "2026-12-21",
+      "match": "Cardenales de Lara vs Bravos de Margarita",
+      "pick": "RL|H|1.5",
+      "odds": 1.3,
+      "paso": 1,
+      "stake": 5,
+      "cobro": 0,
+      "neto": 0,
+      "res": null
+    },
     "produjo": 0,
-    "aciertosSemana": 5,
-    "semanaAnterior": null,
-    "mostrarResumenAnterior": false
+    "aciertosSemana": 0,
+    "semanaAnterior": {
+      "week": "2026-12-14",
+      "produjo": 0,
+      "aciertos": 5,
+      "fallos": 1,
+      "apuestas": 6
+    },
+    "mostrarResumenAnterior": true
   },
   "semanas": [
     {
@@ -25,10 +42,19 @@
       "neto": 0,
       "capital": 5,
       "estado": "cerrada"
+    },
+    {
+      "week": "2026-12-21",
+      "apuestas": 1,
+      "aciertos": 0,
+      "fallos": 0,
+      "neto": 0,
+      "capital": 0,
+      "estado": "en curso"
     }
   ],
   "totales": {
-    "apuestas": 6,
+    "apuestas": 7,
     "aciertos": 5,
     "fallos": 1,
     "neto": 0,
@@ -106,6 +132,18 @@
       "cobro": 0,
       "neto": -6.25,
       "res": "L"
+    },
+    {
+      "week": "2026-12-21",
+      "day": "2026-12-21",
+      "match": "Cardenales de Lara vs Bravos de Margarita",
+      "pick": "RL|H|1.5",
+      "odds": 1.3,
+      "paso": 1,
+      "stake": 5,
+      "cobro": 0,
+      "neto": 0,
+      "res": null
     }
   ]
 }
