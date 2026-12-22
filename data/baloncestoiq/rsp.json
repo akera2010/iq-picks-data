@@ -1,28 +1,17 @@
 {
-  "generado": "2026-12-21T09:30:46.881Z",
+  "generado": "2026-12-22T07:58:44.320Z",
   "app": "baloncestoiq",
   "desde": "2026-12-13",
-  "hoy": "2026-12-21",
-  "dias": 9,
+  "hoy": "2026-12-22",
+  "dias": 10,
   "estadoHoy": {
-    "hoy": "2026-12-21",
+    "hoy": "2026-12-22",
     "semana": "2026-12-21",
     "paso": 1,
-    "stake": 5,
-    "estado": "en juego",
-    "fila": {
-      "week": "2026-12-21",
-      "day": "2026-12-21",
-      "match": "Purdue Boilermakers – California Baptist Lancers",
-      "pick": "HC_V:+23.5",
-      "odds": 1.92,
-      "paso": 1,
-      "stake": 5,
-      "cobro": 0,
-      "neto": 0,
-      "res": null
-    },
-    "produjo": 0,
+    "stake": 0,
+    "estado": "cerrada hasta el lunes",
+    "fila": null,
+    "produjo": -5,
     "aciertosSemana": 0,
     "semanaAnterior": {
       "week": "2026-12-14",
@@ -31,7 +20,7 @@
       "fallos": 1,
       "apuestas": 2
     },
-    "mostrarResumenAnterior": true
+    "mostrarResumenAnterior": false
   },
   "semanas": [
     {
@@ -47,18 +36,18 @@
       "week": "2026-12-21",
       "apuestas": 1,
       "aciertos": 0,
-      "fallos": 0,
-      "neto": 0,
+      "fallos": 1,
+      "neto": -5,
       "capital": 0,
-      "estado": "en curso"
+      "estado": "cerrada"
     }
   ],
   "totales": {
     "apuestas": 3,
     "aciertos": 1,
-    "fallos": 1,
-    "neto": 0,
-    "acierto": 0.5
+    "fallos": 2,
+    "neto": -5,
+    "acierto": 0.3333333333333333
   },
   "filas": [
     {
@@ -94,8 +83,8 @@
       "paso": 1,
       "stake": 5,
       "cobro": 0,
-      "neto": 0,
-      "res": null
+      "neto": -5,
+      "res": "L"
     }
   ]
 }
