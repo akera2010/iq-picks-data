@@ -1,29 +1,18 @@
 {
-  "generado": "2026-12-23T09:32:53.500Z",
+  "generado": "2026-12-24T05:32:20.781Z",
   "app": "beisboliq",
   "desde": "2026-12-13",
-  "hoy": "2026-12-23",
+  "hoy": "2026-12-24",
   "dias": 11,
   "estadoHoy": {
-    "hoy": "2026-12-23",
+    "hoy": "2026-12-24",
     "semana": "2026-12-21",
-    "paso": 3,
-    "stake": 1.97,
+    "paso": 4,
+    "stake": 2.56,
     "estado": "en juego",
-    "fila": {
-      "week": "2026-12-21",
-      "day": "2026-12-23",
-      "match": "Indios de Mayaguez vs Senadores de San Juan",
-      "pick": "RL|H|1.5",
-      "odds": 1.3,
-      "paso": 3,
-      "stake": 1.97,
-      "cobro": 0,
-      "neto": 0,
-      "res": null
-    },
-    "produjo": 1.97,
-    "aciertosSemana": 2,
+    "fila": null,
+    "produjo": 2.56,
+    "aciertosSemana": 3,
     "semanaAnterior": {
       "week": "2026-12-14",
       "produjo": 0,
@@ -46,19 +35,19 @@
     {
       "week": "2026-12-21",
       "apuestas": 3,
-      "aciertos": 2,
+      "aciertos": 3,
       "fallos": 0,
-      "neto": 1.97,
-      "capital": 6.97,
+      "neto": 2.56,
+      "capital": 7.56,
       "estado": "en curso"
     }
   ],
   "totales": {
     "apuestas": 9,
-    "aciertos": 7,
+    "aciertos": 8,
     "fallos": 1,
-    "neto": 1.97,
-    "acierto": 0.875
+    "neto": 2.56,
+    "acierto": 0.8888888888888888
   },
   "filas": [
     {
@@ -165,9 +154,9 @@
       "odds": 1.3,
       "paso": 3,
       "stake": 1.97,
-      "cobro": 0,
-      "neto": 0,
-      "res": null
+      "cobro": 2.56,
+      "neto": 0.59,
+      "res": "W"
     }
   ]
 }
