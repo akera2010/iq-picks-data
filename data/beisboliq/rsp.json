@@ -1,16 +1,27 @@
 {
-  "generado": "2026-12-24T15:45:53.536Z",
+  "generado": "2026-12-25T05:34:42.168Z",
   "app": "beisboliq",
   "desde": "2026-12-13",
-  "hoy": "2026-12-24",
-  "dias": 11,
+  "hoy": "2026-12-25",
+  "dias": 12,
   "estadoHoy": {
-    "hoy": "2026-12-24",
+    "hoy": "2026-12-25",
     "semana": "2026-12-21",
     "paso": 4,
     "stake": 2.56,
     "estado": "en juego",
-    "fila": null,
+    "fila": {
+      "week": "2026-12-21",
+      "day": "2026-12-25",
+      "match": "Mayos de Navojoa vs Naranjeros de Hermosillo",
+      "pick": "RL|A|1.5",
+      "odds": 1.41,
+      "paso": 4,
+      "stake": 2.56,
+      "cobro": 0,
+      "neto": 0,
+      "res": null
+    },
     "produjo": 2.56,
     "aciertosSemana": 3,
     "semanaAnterior": {
@@ -34,7 +45,7 @@
     },
     {
       "week": "2026-12-21",
-      "apuestas": 3,
+      "apuestas": 4,
       "aciertos": 3,
       "fallos": 0,
       "neto": 2.56,
@@ -43,7 +54,7 @@
     }
   ],
   "totales": {
-    "apuestas": 9,
+    "apuestas": 10,
     "aciertos": 8,
     "fallos": 1,
     "neto": 2.56,
@@ -157,6 +168,18 @@
       "cobro": 2.56,
       "neto": 0.59,
       "res": "W"
+    },
+    {
+      "week": "2026-12-21",
+      "day": "2026-12-25",
+      "match": "Mayos de Navojoa vs Naranjeros de Hermosillo",
+      "pick": "RL|A|1.5",
+      "odds": 1.41,
+      "paso": 4,
+      "stake": 2.56,
+      "cobro": 0,
+      "neto": 0,
+      "res": null
     }
   ]
 }
