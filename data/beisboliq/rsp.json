@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-26T04:01:11.210Z",
+  "generado": "2026-12-26T04:31:00.883Z",
   "app": "beisboliq",
   "desde": "2026-12-13",
   "hoy": "2026-12-26",
@@ -7,11 +7,11 @@
   "estadoHoy": {
     "hoy": "2026-12-26",
     "semana": "2026-12-21",
-    "paso": 5,
+    "paso": 1,
     "stake": 0,
-    "estado": "esperando el resultado anterior",
+    "estado": "cerrada hasta el lunes",
     "fila": null,
-    "produjo": 2.56,
+    "produjo": 0,
     "aciertosSemana": 3,
     "semanaAnterior": {
       "week": "2026-12-14",
@@ -36,18 +36,18 @@
       "week": "2026-12-21",
       "apuestas": 4,
       "aciertos": 3,
-      "fallos": 0,
-      "neto": 2.56,
-      "capital": 7.56,
-      "estado": "en curso"
+      "fallos": 1,
+      "neto": 0,
+      "capital": 5,
+      "estado": "cerrada"
     }
   ],
   "totales": {
     "apuestas": 10,
     "aciertos": 8,
-    "fallos": 1,
-    "neto": 2.56,
-    "acierto": 0.8888888888888888
+    "fallos": 2,
+    "neto": 0,
+    "acierto": 0.8
   },
   "filas": [
     {
@@ -167,8 +167,8 @@
       "paso": 4,
       "stake": 2.56,
       "cobro": 0,
-      "neto": 0,
-      "res": null
+      "neto": -2.56,
+      "res": "L"
     }
   ]
 }
