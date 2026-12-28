@@ -1,26 +1,37 @@
 {
-  "generado": "2026-12-27T10:38:23.282Z",
+  "generado": "2026-12-28T04:01:19.069Z",
   "app": "beisboliq",
   "desde": "2026-12-13",
-  "hoy": "2026-12-27",
+  "hoy": "2026-12-28",
   "dias": 15,
   "estadoHoy": {
-    "hoy": "2026-12-27",
-    "semana": "2026-12-21",
+    "hoy": "2026-12-28",
+    "semana": "2026-12-28",
     "paso": 1,
-    "stake": 0,
-    "estado": "cerrada hasta el lunes",
-    "fila": null,
-    "produjo": 0,
-    "aciertosSemana": 3,
-    "semanaAnterior": {
-      "week": "2026-12-14",
-      "produjo": 0,
-      "aciertos": 5,
-      "fallos": 1,
-      "apuestas": 6
+    "stake": 5,
+    "estado": "en juego",
+    "fila": {
+      "week": "2026-12-28",
+      "day": "2026-12-28",
+      "match": "Perth Heat vs Adelaide Giants",
+      "pick": "RL|A|1.5",
+      "odds": 1.42,
+      "paso": 1,
+      "stake": 5,
+      "cobro": 0,
+      "neto": 0,
+      "res": null
     },
-    "mostrarResumenAnterior": false
+    "produjo": 0,
+    "aciertosSemana": 0,
+    "semanaAnterior": {
+      "week": "2026-12-21",
+      "produjo": 0,
+      "aciertos": 3,
+      "fallos": 1,
+      "apuestas": 4
+    },
+    "mostrarResumenAnterior": true
   },
   "semanas": [
     {
