@@ -1,16 +1,27 @@
 {
-  "generado": "2026-12-28T04:31:15.734Z",
+  "generado": "2026-12-28T05:32:14.597Z",
   "app": "baloncestoiq",
   "desde": "2026-12-13",
   "hoy": "2026-12-28",
-  "dias": 14,
+  "dias": 15,
   "estadoHoy": {
     "hoy": "2026-12-28",
     "semana": "2026-12-28",
     "paso": 1,
     "stake": 5,
     "estado": "en juego",
-    "fila": null,
+    "fila": {
+      "week": "2026-12-28",
+      "day": "2026-12-28",
+      "match": "Toronto Raptors – New Orleans Pelicans",
+      "pick": "LOC_O:108.5",
+      "odds": 1.3,
+      "paso": 1,
+      "stake": 5,
+      "cobro": 0,
+      "neto": 0,
+      "res": null
+    },
     "produjo": 0,
     "aciertosSemana": 0,
     "semanaAnterior": {
@@ -40,10 +51,19 @@
       "neto": -5,
       "capital": 0,
       "estado": "cerrada"
+    },
+    {
+      "week": "2026-12-28",
+      "apuestas": 1,
+      "aciertos": 0,
+      "fallos": 0,
+      "neto": 0,
+      "capital": 0,
+      "estado": "en curso"
     }
   ],
   "totales": {
-    "apuestas": 3,
+    "apuestas": 4,
     "aciertos": 1,
     "fallos": 2,
     "neto": -5,
@@ -85,6 +105,18 @@
       "cobro": 0,
       "neto": -5,
       "res": "L"
+    },
+    {
+      "week": "2026-12-28",
+      "day": "2026-12-28",
+      "match": "Toronto Raptors – New Orleans Pelicans",
+      "pick": "LOC_O:108.5",
+      "odds": 1.3,
+      "paso": 1,
+      "stake": 5,
+      "cobro": 0,
+      "neto": 0,
+      "res": null
     }
   ]
 }
