@@ -1,17 +1,17 @@
 {
-  "generado": "2026-12-29T08:41:28.038Z",
+  "generado": "2026-12-29T08:52:51.820Z",
   "app": "baloncestoiq",
   "desde": "2026-12-13",
   "hoy": "2026-12-29",
-  "dias": 15,
+  "dias": 16,
   "estadoHoy": {
     "hoy": "2026-12-29",
     "semana": "2026-12-28",
-    "paso": 2,
+    "paso": 1,
     "stake": 0,
-    "estado": "esperando el resultado anterior",
+    "estado": "cerrada hasta el lunes",
     "fila": null,
-    "produjo": 0,
+    "produjo": -5,
     "aciertosSemana": 0,
     "semanaAnterior": {
       "week": "2026-12-21",
@@ -45,18 +45,18 @@
       "week": "2026-12-28",
       "apuestas": 1,
       "aciertos": 0,
-      "fallos": 0,
-      "neto": 0,
+      "fallos": 1,
+      "neto": -5,
       "capital": 0,
-      "estado": "en curso"
+      "estado": "cerrada"
     }
   ],
   "totales": {
     "apuestas": 4,
     "aciertos": 1,
-    "fallos": 2,
-    "neto": -5,
-    "acierto": 0.3333333333333333
+    "fallos": 3,
+    "neto": -10,
+    "acierto": 0.25
   },
   "filas": [
     {
@@ -104,8 +104,8 @@
       "paso": 1,
       "stake": 5,
       "cobro": 0,
-      "neto": 0,
-      "res": null
+      "neto": -5,
+      "res": "L"
     }
   ]
 }
