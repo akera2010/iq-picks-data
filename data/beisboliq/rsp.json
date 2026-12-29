@@ -1,28 +1,17 @@
 {
-  "generado": "2026-12-28T09:33:11.144Z",
+  "generado": "2026-12-29T08:41:27.984Z",
   "app": "beisboliq",
   "desde": "2026-12-13",
-  "hoy": "2026-12-28",
-  "dias": 15,
+  "hoy": "2026-12-29",
+  "dias": 16,
   "estadoHoy": {
-    "hoy": "2026-12-28",
+    "hoy": "2026-12-29",
     "semana": "2026-12-28",
     "paso": 1,
-    "stake": 5,
-    "estado": "en juego",
-    "fila": {
-      "week": "2026-12-28",
-      "day": "2026-12-28",
-      "match": "Tomateros de Culiacan vs Mayos de Navojoa",
-      "pick": "RL|H|1.5",
-      "odds": 1.3,
-      "paso": 1,
-      "stake": 5,
-      "cobro": 0,
-      "neto": 0,
-      "res": null
-    },
-    "produjo": 0,
+    "stake": 0,
+    "estado": "cerrada hasta el lunes",
+    "fila": null,
+    "produjo": -5,
     "aciertosSemana": 0,
     "semanaAnterior": {
       "week": "2026-12-21",
@@ -31,7 +20,7 @@
       "fallos": 1,
       "apuestas": 4
     },
-    "mostrarResumenAnterior": true
+    "mostrarResumenAnterior": false
   },
   "semanas": [
     {
@@ -56,18 +45,18 @@
       "week": "2026-12-28",
       "apuestas": 1,
       "aciertos": 0,
-      "fallos": 0,
-      "neto": 0,
+      "fallos": 1,
+      "neto": -5,
       "capital": 0,
-      "estado": "en curso"
+      "estado": "cerrada"
     }
   ],
   "totales": {
     "apuestas": 11,
     "aciertos": 8,
-    "fallos": 2,
-    "neto": 0,
-    "acierto": 0.8
+    "fallos": 3,
+    "neto": -5,
+    "acierto": 0.7272727272727273
   },
   "filas": [
     {
@@ -199,8 +188,8 @@
       "paso": 1,
       "stake": 5,
       "cobro": 0,
-      "neto": 0,
-      "res": null
+      "neto": -5,
+      "res": "L"
     }
   ]
 }

@@ -1,15 +1,15 @@
 {
-  "generado": "2026-12-28T09:33:11.131Z",
+  "generado": "2026-12-29T08:41:27.946Z",
   "app": "futboliq",
   "desde": "2026-12-13",
-  "hoy": "2026-12-28",
-  "dias": 13,
+  "hoy": "2026-12-29",
+  "dias": 14,
   "estadoHoy": {
-    "hoy": "2026-12-28",
+    "hoy": "2026-12-29",
     "semana": "2026-12-28",
     "paso": 1,
-    "stake": 5,
-    "estado": "en juego",
+    "stake": 0,
+    "estado": "empieza el lunes",
     "fila": null,
     "produjo": 0,
     "aciertosSemana": 0,
@@ -20,7 +20,7 @@
       "fallos": 1,
       "apuestas": 1
     },
-    "mostrarResumenAnterior": true
+    "mostrarResumenAnterior": false
   },
   "semanas": [
     {
